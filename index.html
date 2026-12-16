@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VELOCITY — Not made to follow.</title>
+<meta name="description" content="VELOCITY: an immersive 3D sneaker experience. Demo catalog.">
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+<script src="vendor/gsap.min.js"></script><script src="vendor/ScrollTrigger.min.js"></script>
+<script type="module" src="js/main.js"></script>
+</head><body>
+<div id="loader"><svg viewBox="0 0 120 50" width="120"><path d="M4 38 C8 20 24 22 36 16 L52 26 C70 22 96 28 112 36 L112 44 L4 44Z" fill="none" stroke="currentColor" stroke-width="2" pathLength="1"/></svg><p id="pct">0%</p></div>
+<div id="progress"></div><div id="cursor"></div>
+<canvas id="gl" aria-hidden="true"></canvas>
+<header class="nav"><a href="#top" class="logo">VELOCITY</a>
+<button class="menu" aria-expanded="false" aria-controls="links">Menu</button>
+<nav id="links"><a href="#story">Story</a><a href="#customize">Customize</a><a href="#collection">Collection</a><a href="#tech">Technology</a></nav>
+<button class="cart" id="cart" aria-label="Cart">Cart <b id="count">0</b></button></header>
+
+<main id="top">
+<section class="hero"><div class="hero__in">
+<h1 id="h1" aria-label="Not made to follow.">NOT MADE TO FOLLOW.</h1>
+<p class="sub">Engineered for movement. Designed to stand apart.</p>
+<p class="ctas"><a class="btn" data-magnetic href="#collection">EXPLORE COLLECTION</a><a class="btn ghost" data-magnetic href="#tech">DISCOVER THE TECHNOLOGY</a></p></div></section>
+
+<section class="story" id="story"><div class="stage">
+<p class="cap"><i>01 / THE SILHOUETTE</i><b>One line. No compromise.</b></p>
+<p class="cap"><i>02 / THE DETAILS</i><b>Mesh, stitching, laces, sole. Every millimeter decided.</b></p>
+<p class="cap"><i>03 / THE TECHNOLOGY</i><b>Pulled apart to show what holds you up.</b></p>
+<p class="cap"><i>04 / THE ENGINEERING</i><b>Three layers. One stride.</b></p>
+<p class="cap"><i>05 / THE FINAL PRODUCT</i><b>VELOCITY ONE.</b></p>
+</div></section>
+
+<section class="viewer" id="customize"><div id="pad" tabindex="0" aria-label="3D sneaker viewer. Drag to rotate, scroll or pinch to zoom."><span class="hint">Drag to rotate · pinch/scroll to zoom</span></div>
+<aside class="panel"><h2>MAKE IT YOURS</h2>
+<div class="ways" id="ways"></div><div id="pickers"></div>
+<div class="info" id="info" aria-live="polite">Select a hotspot to inspect a component.</div>
+<button class="btn ghost" id="reset">RESET</button> <button class="btn ghost" id="cam">RESET CAMERA</button></aside></section>
+
+<section class="solid reel" id="collection"><h2 class="big">COLLECTION</h2><p class="muted">Demo catalog — fictional products and prices.</p>
+<div class="reel__stage"><div class="track" id="track"></div></div></section>
+
+<section class="solid tech" id="tech"><h2 class="big">ENGINEERING<br>DOCUMENTARY</h2>
+<svg viewBox="0 0 800 260" class="diagram" role="img" aria-label="Diagram of the three layers: upper, midsole, outsole"><path id="dp" d="M20 200 C80 120 160 140 230 100 L330 150 C470 120 650 150 780 190 L780 230 L20 230Z" fill="none" stroke="#ff5a1f" stroke-width="3"/>
+<g class="lbl"><line x1="300" y1="130" x2="300" y2="40"/><text x="300" y="30">MESH UPPER</text><line x1="520" y1="170" x2="520" y2="90"/><text x="520" y="80">FOAM CORE</text><line x1="640" y1="230" x2="640" y2="256"/><text x="640" y="256">OUTSOLE</text></g></svg>
+<div class="specs"><article data-reveal><b>212 g</b><span>Size 42 weight (demo spec)</span></article><article data-reveal><b>3 layers</b><span>Upper, core, outsole</span></article><article data-reveal><b>8 mm</b><span>Heel-to-toe drop (demo spec)</span></article></div></section>
+</main>
+<footer class="solid"><p>© VELOCITY — demo project. Shoe model: “MaterialsVariantsShoe” © Shopify, CC BY 4.0 (Khronos glTF Sample Assets).</p></footer>
+<dialog id="dlg"><form method="dialog"><button class="x" aria-label="Close">×</button></form><div id="dbody"></div></dialog>
+<div id="toast" role="status"></div>
+</body></html>
